@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; background:#eef3ff; padding:20px; }
+.app { max-width:600px; margin:auto; text-align:center; }
+input { padding:10px; width:70%; border-radius:6px; margin-right:5px; }
+button { padding:10px; border-radius:6px; cursor:pointer; }
+.small { padding:5px 8px; margin:3px; font-size:12px; }
+.card { background:white; padding:20px; border-radius:10px; margin-top:20px; box-shadow:0 3px 10px rgba(0,0,0,0.1); }
+.error { color:red; margin-top:10px; }
+.muted { color:gray; }
+.time { font-size:12px; color:gray; margin-top:5px; }
+
